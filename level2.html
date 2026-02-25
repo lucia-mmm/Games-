@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Timeline</title>
+    <link rel="stylesheet" href="styleslvl2.css">
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hearts-bg"></div>
+
+    <h1>Nuestra Timeline</h1>
+    
+    <div id="status-bar">
+    <span id="lives">❤️❤️❤️</span>
+    </div>
+
+    <div class="timeline-container">
+        <div class="line"></div>
+        <div id="timeline" class="timeline"></div>
+    </div>
+
+    <div id="deck-container">
+        <div id="deck" class="deck"></div>
+        <button id="reset-btn" onclick="location.reload()" style="display:none;">REINTENTAR 🔄</button>
+    </div>
+
+   <div id="victory-modal" class="modal-overlay">
+    <div class="modal-content">
+        <h2 class="victory-text">¡Victoria! Nivel 3 Desbloqueado</h2>
+        <button class="menu-btn" onclick="window.location.href='index.html'">VOLVER AL MENU</button>
+    </div>
+
+
+    </div>
+
+    <script src="scriptlvl2.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Game</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="hearts-bg"></div>
+
+  <section class="hero">
+    <div class="hero-glow"></div>
+
+    <h1 class="arcade-title" data-text="UNLOCK OUR ADVENTURE">
+      UNLOCK OUR ADVENTURE
+    </h1>
+
+    <img src="imagen.png" class="hero-image" alt="special">
+
+    <button class="arcade-btn" onclick="scrollToLevels()">
+      START GAME
+    </button>
+  </section>
+
+
+  <h1 class="ready-title" data-text="Ready for it? . . .">
+     READY FOR IT? ...</h1>
+
+
+  <section class="levels" id="levels">
+  
+    <a href="level1.html" class="level-link" id="link1">
+      <div class="level-card locked" id="lvl1">
+        <div class="lock">🔒</div>
+        <div class="level-image-container">
+          <img src="level.jpeg" alt="Mundo 1" class="level-thumb">
+        </div>
+        <div class="level-footer">
+          <div class="icon" data-text="1">1</div>
+          <h3 data-text="LEVEL 1">LEVEL 1</h3>
+        </div>
+      </div>
+    </a>
+
+    <a href="level2.html" class="level-link" id="link2">
+      <div class="level-card locked" id="lvl2">
+        <div class="lock">🔒</div>
+        <div class="level-image-container">
+          <img src="level.jpeg" alt="Mundo 2" class="level-thumb">
+        </div>
+        <div class="level-footer">
+          <div class="icon" data-text="2">2</div>
+          <h3 data-text="LEVEL 2">LEVEL 2</h3>
+        </div>
+      </div>
+    </a>
+
+    <a href="level3.html" class="level-link" id="link3">
+      <div class="level-card locked" id="lvl3">
+        <div class="lock">🔒</div>
+        <div class="level-image-container">
+          <img src="level.jpeg" alt="Mundo 3" class="level-thumb">
+        </div>
+        <div class="level-footer">
+          <div class="icon" data-text="3">3</div>
+          <h3 data-text="LEVEL 3">LEVEL 3</h3>
+        </div>
+      </div>
+    </a>
+
+    <a href="level4.html" class="level-link" id="link4">
+      <div class="level-card locked" id="lvl4">
+        <div class="lock">🔒</div>
+        <div class="level-image-container">
+          <img src="level.jpeg" alt="Mundo 4" class="level-thumb">
+        </div>
+        <div class="level-footer">
+          <div class="icon" data-text="4">4</div>
+          <h3 data-text="LEVEL 4">LEVEL 4</h3>
+        </div>
+      </div>
+    </a>
+
+  </section>
+
+  <section>
+    
+    <div style="font-family: 'Press Start 2P'; font-size: 15px; color: #ff4d88; margin-bottom: 8px;filter: drop-shadow(5px 5px 5px white);">
+    ADVENTURE PROGRESS
+</div>
+<div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

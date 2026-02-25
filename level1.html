@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="styleslvl1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hearts-bg"></div> <div class="quiz-container" id="quiz">
+        <div class="stats">
+            <div id="lives-container">❤️❤️❤️</div>
+            <div id="progress">Nivel 1 - 1/10</div>
+        </div>
+        
+        <div class="quiz-header">
+            <h2 id="question" data-text="Cargando...">Cargando...</h2>
+            <div id="options-list">
+                <button class="answer-btn" id="a">Opción A</button>
+                <button class="answer-btn" id="b">Opción B</button>
+                <button class="answer-btn" id="c">Opción C</button>
+                <button class="answer-btn" id="d">Opción D</button>
+            </div>
+            <button id="confirm-btn" disabled>CONFIRMAR</button>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content" id="modal-container">
+            <h2 id="modal-title"></h2>
+            <div class="modal-body">
+                <div class="modal-image-wrapper">
+                    <img id="modal-img" src="" alt="Resultado">
+                </div>
+                <p id="modal-text"></p>
+            </div>
+            <button id="next-btn">CONTINUAR</button>
+        </div>
+    </div>
+
+    <script src="scriptlvl1.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photera</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleslvl4.css">
+</head>
+<body>
+
+       
+ <div class="hearts-bg"></div> <div class="quiz-container" id="quiz">
+        <div class="stats">
+            
+        </div>
+
+    <div id="game-container">
+        <header id="game-header">
+            <div class="stat">FOTO: <span id="ronda-val">1</span>/12</div>
+            <div class="stat">PUNTOS: <span id="puntos-val">0</span></div>
+        </header>
+
+        <main id="game-board">
+            <div class="image-card">
+                <img id="current-img" src="" alt="Foto">
+                <div id="result-badge" class="hidden">FECHA REAL: <span id="real-date-val"></span></div>
+                <div id="desc-box" class="description-overlay hidden"></div>
+            </div>
+
+            <section class="controls">
+                <h1 id="date-display">1 de Octubre 2025</h1>
+                <div class="slider-container">
+                    <input type="range" id="date-slider" min="0" max="150" value="0">
+                </div>
+                <button id="main-btn">ENVIAR</button>
+            </section>
+        </main>
+
+        <div id="final-screen" class="hidden">
+            <h1 class="final-title">¡RESULTADOS!</h1>
+            <div id="summary-grid"></div>
+            <div class="final-score">TOTAL: <span id="total-val">0</span> Puntos </div>
+            <button class="retry-btn" onclick="location.reload()">REINTENTAR</button>
+        </div>
+    </div>
+
+    <script src="scriptlvl4.js"></script>
+</body>
+</html>
